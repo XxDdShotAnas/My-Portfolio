@@ -68,15 +68,15 @@
             brandName: "Anas.dev",
             discordUsername: "_a7nx",
             discordUserId: "1139228323633954916",
-            CLIENT_ID: "1574105122416361562", //
+            CLIENT_ID: "1574105122416361562",
             REDIRECT_URI: "https://my-portfolio-production-be6cb3f1.up.railway.app/auth/discord/callback",
             API_BASE_URL: "https://my-portfolio-production-be6cb3f1.up.railway.app",
-    pricing: {
-        starter: "$12",
-        pro: "$30",
-        custom: "$50+"
-    }
-};
+            pricing: {
+                starter: "$12",
+                pro: "$30",
+                custom: "$50+"
+            }
+        };
     </script>
 
     <header class="sticky top-0 z-40 backdrop-blur-md bg-[#0b0e14]/85 border-b border-white/10">
@@ -91,6 +91,7 @@
             <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
                 <a href="#projects" class="hover:text-white transition-colors" data-i18n="nav_projects">Featured Bots</a>
                 <a href="#services" class="hover:text-white transition-colors" data-i18n="nav_services">Packages & Pricing</a>
+                <a href="#payments" class="hover:text-white transition-colors" data-i18n="nav_payments">Payment Methods</a>
                 <a href="#order" class="hover:text-white transition-colors" data-i18n="nav_order">Order Builder</a>
             </nav>
 
@@ -165,6 +166,39 @@
                     <p class="text-gray-400 text-sm mb-6">Custom queues, APIs, or specialized workflows tailored to your server.</p>
                 </div>
                 <button type="button" onclick="selectPackage('Custom Bot ($50+)')" class="w-full py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white text-sm font-semibold cursor-pointer">Select Custom</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="payments" class="py-12 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="mb-6">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-2" data-i18n="pay_title">Payment Methods</h2>
+            <p class="text-gray-400 text-sm" data-i18n="pay_desc">Payment details and confirmation are handled directly after your order is accepted in the server.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glow-card bg-cardDark rounded-2xl p-6">
+                <div class="w-10 h-10 rounded-xl bg-blurple/15 border border-blurple/30 flex items-center justify-center text-blurple mb-4">
+                    <i class="fa-brands fa-paypal text-lg"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-1.5" data-i18n="pay_m1_title">PayPal</h3>
+                <p class="text-gray-400 text-sm" data-i18n="pay_m1_desc">Suitable for international payments once order details are confirmed.</p>
+            </div>
+
+            <div class="glow-card bg-cardDark rounded-2xl p-6">
+                <div class="w-10 h-10 rounded-xl bg-blurple/15 border border-blurple/30 flex items-center justify-center text-blurple mb-4">
+                    <i class="fa-solid fa-wallet text-lg"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-1.5" data-i18n="pay_m2_title">E-Wallets / Instant Transfer</h3>
+                <p class="text-gray-400 text-sm" data-i18n="pay_m2_desc">Fast digital wallet or local transfer options shared in your order channel.</p>
+            </div>
+
+            <div class="glow-card bg-cardDark rounded-2xl p-6">
+                <div class="w-10 h-10 rounded-xl bg-blurple/15 border border-blurple/30 flex items-center justify-center text-blurple mb-4">
+                    <i class="fa-solid fa-shield-check text-lg"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-1.5" data-i18n="pay_m3_title">Agreed Milestones</h3>
+                <p class="text-gray-400 text-sm" data-i18n="pay_m3_desc">Clear terms before work begins, with no hidden charges.</p>
             </div>
         </div>
     </section>
@@ -444,6 +478,7 @@
             ar: {
                 nav_projects: "أعمالي",
                 nav_services: "الباقات",
+                nav_payments: "طرق الدفع",
                 nav_order: "اطلب بوت",
                 nav_cta: "اطلب الآن",
                 hero_status: "متاح لاستقبال طلبات البوتات",
@@ -452,6 +487,14 @@
                 hero_btn_order: "اطلب بوتك الآن",
                 proj_title: "أبرز الأنظمة",
                 price_title: "الباقات",
+                pay_title: "طرق الدفع",
+                pay_desc: "يتم توضيح تفاصيل الدفع وتأكيدها داخل روم طلبك بعد قبول الطلب في السيرفر.",
+                pay_m1_title: "PayPal",
+                pay_m1_desc: "مناسب للتحويلات الدولية بعد الاتفاق على تفاصيل البوت والسعر.",
+                pay_m2_title: "المحافظ الإلكترونية / التحويل",
+                pay_m2_desc: "خيارات تحويل سريعة ومباشرة يتم تزويدك بها داخل قناة الطلب.",
+                pay_m3_title: "اتفاق واضح قبل البدء",
+                pay_m3_desc: "تحديد السعر والآلية بوضوح قبل بدء البرمجة بدون رسوم مخفية.",
                 ord_title: "إرسال طلب بوت",
                 ord_desc: "اربط حساب ديسكورد أولاً للدخول تلقائياً إلى سيرفر الطلبات.",
                 oauth_title: "ربط حساب ديسكورد",
